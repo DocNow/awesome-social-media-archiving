@@ -57,6 +57,7 @@ written material that help people use their downloaded data.
 ### Twitter
 
 - [twitter-to-sqlite](https://github.com/dogsheep/twitter-to-sqlite)
+- [twtData Archive Viewer](https://twtdata.com/talk-to-your-archive/) - hosted search, timeline and CSV export for the X/Twitter archive ZIP (paid, free trial).
 
 ## Guides
 
